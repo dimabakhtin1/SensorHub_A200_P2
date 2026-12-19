@@ -22,8 +22,8 @@ C20;100 nF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариа�
 C21;100 nF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариант
 J1;MP_PT_150_10_M1_L;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical;Основной вариант
 J2;5 V REGULATED;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical;Основной вариант
-J3;TO A200 XP1;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical;Основной вариант
-J4;TO A200 XP3/XP4;Connector_JST:JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical;Основной вариант
+J3;TO HOST XP1;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical;Основной вариант
+J4;TO HOST XP3/XP4;Connector_JST:JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical;Основной вариант
 J5;S2 / RESISTIVE FIXTURE;Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical;Основной вариант
 J6;FIXTURE ARM, 2 SHUNTS;Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical;Основной вариант
 R1;10k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант

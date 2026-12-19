@@ -69,10 +69,10 @@
   "pin_delta": {
     "R37.2": [
       null,
-      "A200_3V3_ARM"
+      "HOST_3V3_ARM"
     ],
     "J6.4": [
-      "A200_3V3_ARM",
+      "HOST_3V3_ARM",
       "ARM_LIM"
     ],
     "R37.1": [
@@ -309,7 +309,7 @@
     ]
   },
   "routing_original": {
-    "A200_3V3_ARM": {
+    "HOST_3V3_ARM": {
       "pads": 2,
       "mm": 48.47979,
       "segments": 7,
@@ -788,7 +788,7 @@
     }
   },
   "routing_P2": {
-    "A200_3V3_ARM": {
+    "HOST_3V3_ARM": {
       "pads": 2,
       "mm": 5.5,
       "segments": 1,
