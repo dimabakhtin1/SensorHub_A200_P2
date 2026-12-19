@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" role="img" aria-label="SensorHub. Схема электрическая соединений Э4">
+ <g font-family="Arial, DejaVu Sans, sans-serif" xml:space="preserve">
+  <rect x="0" y="0" width="420" height="297" fill="#ffffff" stroke="none" stroke-width="0.22"/>
+  <rect x="9" y="9" width="402" height="279" fill="none" stroke="#253845" stroke-width="0.3"/>
+  <text x="15" y="21" font-size="7" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">SensorHub    /    P2</text>
+  <text x="15" y="32" font-size="4.4" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Схема электрическая соединений</text>
+  <text x="405" y="22" font-size="7" font-weight="700" text-anchor="end" dominant-baseline="central" fill="#192d3a">Э4</text>
+  <line x1="15" y1="39" x2="405" y2="39" stroke="#8a9da9" stroke-width="0.26"/>
+  <line x1="210" y1="43" x2="210" y2="257" stroke="#cad3d9" stroke-width="0.2"/>
+  <g id="mr">
+  <rect x="15" y="43" width="78" height="55.3" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="109" y="43" width="91" height="55.3" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="15.14" y="43.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="109.14" y="43.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="18" y="47.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">МР-РТ 150-10-М1-L с Pt1000</text>
+  <text x="112" y="47.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Адаптер J1</text>
+  <line x1="15" y1="51.5" x2="93" y2="51.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="51.5" x2="200" y2="51.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="55.4" x2="109" y2="55.4" stroke="#5b6772" stroke-width="0.38"/>
+  <circle cx="93" cy="55.4" r=".47" fill="#344856"/><circle cx="109" cy="55.4" r=".47" fill="#344856"/>
+  <text x="18" y="55.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Белый · мост −</text>
+  <text x="112" y="55.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   P_MINUS</text>
+  <line x1="15" y1="59.3" x2="93" y2="59.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="59.3" x2="200" y2="59.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="63.2" x2="109" y2="63.2" stroke="#a43f3b" stroke-width="0.38"/>
+  <circle cx="93" cy="63.2" r=".47" fill="#344856"/><circle cx="109" cy="63.2" r=".47" fill="#344856"/>
+  <text x="18" y="63.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Красный · питание моста</text>
+  <text x="112" y="63.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   REF3V0</text>
+  <line x1="15" y1="67.1" x2="93" y2="67.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="67.1" x2="200" y2="67.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="71" x2="109" y2="71" stroke="#303a44" stroke-width="0.38"/>
+  <circle cx="93" cy="71" r=".47" fill="#344856"/><circle cx="109" cy="71" r=".47" fill="#344856"/>
+  <text x="18" y="71" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Чёрный · мост +</text>
+  <text x="112" y="71" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">3   P_PLUS</text>
+  <line x1="15" y1="74.9" x2="93" y2="74.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="74.9" x2="200" y2="74.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="78.8" x2="109" y2="78.8" stroke="#32689d" stroke-width="0.38"/>
+  <circle cx="93" cy="78.8" r=".47" fill="#344856"/><circle cx="109" cy="78.8" r=".47" fill="#344856"/>
+  <text x="18" y="78.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Синий · возврат моста</text>
+  <text x="112" y="78.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">4   ADAPTER_GND</text>
+  <line x1="15" y1="82.7" x2="93" y2="82.7" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="82.7" x2="200" y2="82.7" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="86.6" x2="109" y2="86.6" stroke="#478264" stroke-width="0.38"/>
+  <circle cx="93" cy="86.6" r=".47" fill="#344856"/><circle cx="109" cy="86.6" r=".47" fill="#344856"/>
+  <text x="18" y="86.6" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Зелёный · Pt1000</text>
+  <text x="112" y="86.6" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">5   RTD_SENSE</text>
+  <line x1="15" y1="90.5" x2="93" y2="90.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="90.5" x2="200" y2="90.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="94.4" x2="109" y2="94.4" stroke="#478264" stroke-width="0.38"/>
+  <circle cx="93" cy="94.4" r=".47" fill="#344856"/><circle cx="109" cy="94.4" r=".47" fill="#344856"/>
+  <text x="18" y="94.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Зелёный · Pt1000</text>
+  <text x="112" y="94.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">6   RTD_LOW</text>
+  </g>
+  <g id="s2">
+  <rect x="15" y="111" width="78" height="39.69999999999999" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="109" y="111" width="91" height="39.69999999999999" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="15.14" y="111.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="109.14" y="111.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="18" y="115.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Датчик S2 / эквивалент</text>
+  <text x="112" y="115.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Адаптер J5</text>
+  <line x1="15" y1="119.5" x2="93" y2="119.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="119.5" x2="200" y2="119.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="123.4" x2="109" y2="123.4" stroke="#a43f3b" stroke-width="0.38"/>
+  <circle cx="93" cy="123.4" r=".47" fill="#344856"/><circle cx="109" cy="123.4" r=".47" fill="#344856"/>
+  <text x="18" y="123.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Красный · возбуждение</text>
+  <text x="112" y="123.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   S2_EXC</text>
+  <line x1="15" y1="127.3" x2="93" y2="127.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="127.3" x2="200" y2="127.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="131.2" x2="109" y2="131.2" stroke="#303a44" stroke-width="0.38"/>
+  <circle cx="93" cy="131.2" r=".47" fill="#344856"/><circle cx="109" cy="131.2" r=".47" fill="#344856"/>
+  <text x="18" y="131.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Чёрный · возврат</text>
+  <text x="112" y="131.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   S2_RETURN</text>
+  <line x1="15" y1="135.1" x2="93" y2="135.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="135.1" x2="200" y2="135.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="139" x2="109" y2="139" stroke="#957317" stroke-width="0.38"/>
+  <circle cx="93" cy="139" r=".47" fill="#344856"/><circle cx="109" cy="139" r=".47" fill="#344856"/>
+  <text x="18" y="139" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Жёлтый · выход 1</text>
+  <text x="112" y="139" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">3   S2_YELLOW</text>
+  <line x1="15" y1="142.9" x2="93" y2="142.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="142.9" x2="200" y2="142.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="146.8" x2="109" y2="146.8" stroke="#32689d" stroke-width="0.38"/>
+  <circle cx="93" cy="146.8" r=".47" fill="#344856"/><circle cx="109" cy="146.8" r=".47" fill="#344856"/>
+  <text x="18" y="146.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Синий · выход 2</text>
+  <text x="112" y="146.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">4   S2_BLUE</text>
+  </g>
+  <g id="5v">
+  <rect x="15" y="161" width="78" height="24.099999999999994" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="109" y="161" width="91" height="24.099999999999994" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="15.14" y="161.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="109.14" y="161.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="18" y="165.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Источник питания 5 В</text>
+  <text x="112" y="165.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Адаптер J2</text>
+  <line x1="15" y1="169.5" x2="93" y2="169.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="169.5" x2="200" y2="169.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="173.4" x2="109" y2="173.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="93" cy="173.4" r=".47" fill="#344856"/><circle cx="109" cy="173.4" r=".47" fill="#344856"/>
+  <text x="18" y="173.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Выход +5 В</text>
+  <text x="112" y="173.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   V5_EXT</text>
+  <line x1="15" y1="177.3" x2="93" y2="177.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="177.3" x2="200" y2="177.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="181.2" x2="109" y2="181.2" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="93" cy="181.2" r=".47" fill="#344856"/><circle cx="109" cy="181.2" r=".47" fill="#344856"/>
+  <text x="18" y="181.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Выход 0 В</text>
+  <text x="112" y="181.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   ADAPTER_GND</text>
+  </g>
+  <g id="j6">
+  <rect x="15" y="205" width="78" height="24.099999999999994" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="109" y="205" width="91" height="24.099999999999994" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="15.14" y="205.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="109.14" y="205.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="18" y="209.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Адаптер J6</text>
+  <text x="112" y="209.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Перемычки для эквивалента S2</text>
+  <line x1="15" y1="213.5" x2="93" y2="213.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="213.5" x2="200" y2="213.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="217.4" x2="109" y2="217.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="93" cy="217.4" r=".47" fill="#344856"/><circle cx="109" cy="217.4" r=".47" fill="#344856"/>
+  <text x="18" y="217.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   S2_OE_N</text>
+  <text x="112" y="217.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   ADAPTER_GND</text>
+  <line x1="15" y1="221.3" x2="93" y2="221.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="109" y1="221.3" x2="200" y2="221.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="93" y1="225.2" x2="109" y2="225.2" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="93" cy="225.2" r=".47" fill="#344856"/><circle cx="109" cy="225.2" r=".47" fill="#344856"/>
+  <text x="18" y="225.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">3   S2_ARM</text>
+  <text x="112" y="225.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">4   ARM_LIM через R37</text>
+  </g>
+  <g id="j3">
+  <rect x="220" y="43" width="78" height="55.3" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="314" y="43" width="91" height="55.3" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="220.14" y="43.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="314.14" y="43.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="223" y="47.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Адаптер J3</text>
+  <text x="317" y="47.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">HOST XP1</text>
+  <line x1="220" y1="51.5" x2="298" y2="51.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="51.5" x2="405" y2="51.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="55.4" x2="314" y2="55.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="55.4" r=".47" fill="#344856"/><circle cx="314" cy="55.4" r=".47" fill="#344856"/>
+  <text x="223" y="55.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   ADAPTER_GND</text>
+  <text x="317" y="55.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   AGND</text>
+  <line x1="220" y1="59.3" x2="298" y2="59.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="59.3" x2="405" y2="59.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="63.2" x2="314" y2="63.2" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="63.2" r=".47" fill="#344856"/><circle cx="314" cy="63.2" r=".47" fill="#344856"/>
+  <text x="223" y="63.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   XP1_CH1</text>
+  <text x="317" y="63.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   CH1</text>
+  <line x1="220" y1="67.1" x2="298" y2="67.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="67.1" x2="405" y2="67.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="71" x2="314" y2="71" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="71" r=".47" fill="#344856"/><circle cx="314" cy="71" r=".47" fill="#344856"/>
+  <text x="223" y="71" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">3   ADAPTER_GND</text>
+  <text x="317" y="71" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">3   AGND</text>
+  <line x1="220" y1="74.9" x2="298" y2="74.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="74.9" x2="405" y2="74.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="78.8" x2="314" y2="78.8" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="78.8" r=".47" fill="#344856"/><circle cx="314" cy="78.8" r=".47" fill="#344856"/>
+  <text x="223" y="78.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">4   XP1_CH2</text>
+  <text x="317" y="78.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">4   CH2</text>
+  <line x1="220" y1="82.7" x2="298" y2="82.7" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="82.7" x2="405" y2="82.7" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="86.6" x2="314" y2="86.6" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="86.6" r=".47" fill="#344856"/><circle cx="314" cy="86.6" r=".47" fill="#344856"/>
+  <text x="223" y="86.6" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">5   ADAPTER_GND</text>
+  <text x="317" y="86.6" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">5   AGND</text>
+  <line x1="220" y1="90.5" x2="298" y2="90.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="90.5" x2="405" y2="90.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="94.4" x2="314" y2="94.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="94.4" r=".47" fill="#344856"/><circle cx="314" cy="94.4" r=".47" fill="#344856"/>
+  <text x="223" y="94.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">6   XP1_CH3</text>
+  <text x="317" y="94.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">6   CH3</text>
+  </g>
+  <g id="j4">
+  <rect x="220" y="111" width="78" height="63.099999999999994" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="314" y="111" width="91" height="63.099999999999994" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="220.14" y="111.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="314.14" y="111.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="223" y="115.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Адаптер J4</text>
+  <text x="317" y="115.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">HOST XP3 и XP4</text>
+  <line x1="220" y1="119.5" x2="298" y2="119.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="119.5" x2="405" y2="119.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="123.4" x2="314" y2="123.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="123.4" r=".47" fill="#344856"/><circle cx="314" cy="123.4" r=".47" fill="#344856"/>
+  <text x="223" y="123.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   MUX_A0</text>
+  <text x="317" y="123.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">XP3.2   Адрес 0</text>
+  <line x1="220" y1="127.3" x2="298" y2="127.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="127.3" x2="405" y2="127.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="131.2" x2="314" y2="131.2" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="131.2" r=".47" fill="#344856"/><circle cx="314" cy="131.2" r=".47" fill="#344856"/>
+  <text x="223" y="131.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   MUX_A1</text>
+  <text x="317" y="131.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">XP3.4   Адрес 1</text>
+  <line x1="220" y1="135.1" x2="298" y2="135.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="135.1" x2="405" y2="135.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="139" x2="314" y2="139" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="139" r=".47" fill="#344856"/><circle cx="314" cy="139" r=".47" fill="#344856"/>
+  <text x="223" y="139" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">3   MUX_A2</text>
+  <text x="317" y="139" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">XP3.6   Адрес 2</text>
+  <line x1="220" y1="142.9" x2="298" y2="142.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="142.9" x2="405" y2="142.9" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="146.8" x2="314" y2="146.8" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="146.8" r=".47" fill="#344856"/><circle cx="314" cy="146.8" r=".47" fill="#344856"/>
+  <text x="223" y="146.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">4   CHOP_125K</text>
+  <text x="317" y="146.8" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">XP3.8   Несущая 125 кГц</text>
+  <line x1="220" y1="150.7" x2="298" y2="150.7" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="150.7" x2="405" y2="150.7" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="154.6" x2="314" y2="154.6" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="154.6" r=".47" fill="#344856"/><circle cx="314" cy="154.6" r=".47" fill="#344856"/>
+  <text x="223" y="154.6" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">5   S2_PWM</text>
+  <text x="317" y="154.6" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">XP4.2   PWM 20 Гц</text>
+  <line x1="220" y1="158.5" x2="298" y2="158.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="158.5" x2="405" y2="158.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="162.4" x2="314" y2="162.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="162.4" r=".47" fill="#344856"/><circle cx="314" cy="162.4" r=".47" fill="#344856"/>
+  <text x="223" y="162.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">6   S2_ARM</text>
+  <text x="317" y="162.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">XP4.4   Вход внешней системы, контроль J6</text>
+  <line x1="220" y1="166.3" x2="298" y2="166.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="166.3" x2="405" y2="166.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="170.2" x2="314" y2="170.2" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="170.2" r=".47" fill="#344856"/><circle cx="314" cy="170.2" r=".47" fill="#344856"/>
+  <text x="223" y="170.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">7   HOST_3V3_ARM</text>
+  <text x="317" y="170.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">XP4.7   +3,3 В на R37</text>
+  </g>
+  <g id="uart">
+  <rect x="220" y="187" width="78" height="31.900000000000006" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="314" y="187" width="91" height="31.900000000000006" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="220.14" y="187.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="314.14" y="187.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="223" y="191.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">HOST XP5</text>
+  <text x="317" y="191.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Преобразователь USB–UART 3,3 В</text>
+  <line x1="220" y1="195.5" x2="298" y2="195.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="195.5" x2="405" y2="195.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="199.4" x2="314" y2="199.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="199.4" r=".47" fill="#344856"/><circle cx="314" cy="199.4" r=".47" fill="#344856"/>
+  <text x="223" y="199.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">1   DGND</text>
+  <text x="317" y="199.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">GND</text>
+  <line x1="220" y1="203.3" x2="298" y2="203.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="203.3" x2="405" y2="203.3" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="207.2" x2="314" y2="207.2" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="207.2" r=".47" fill="#344856"/><circle cx="314" cy="207.2" r=".47" fill="#344856"/>
+  <text x="223" y="207.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">2   TX HOST</text>
+  <text x="317" y="207.2" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">RX</text>
+  <line x1="220" y1="211.1" x2="298" y2="211.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="211.1" x2="405" y2="211.1" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="215" x2="314" y2="215" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="215" r=".47" fill="#344856"/><circle cx="314" cy="215" r=".47" fill="#344856"/>
+  <text x="223" y="215" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">4   RX HOST</text>
+  <text x="317" y="215" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">TX</text>
+  </g>
+  <g id="usb">
+  <rect x="220" y="235" width="78" height="16.30000000000001" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="314" y="235" width="91" height="16.30000000000001" fill="#ffffff" stroke="#607886" stroke-width="0.22"/>
+  <rect x="220.14" y="235.14" width="77.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <rect x="314.14" y="235.14" width="90.72" height="8.36" fill="#e8eff4" stroke="none" stroke-width="0.22"/>
+  <text x="223" y="239.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">Преобразователь USB–UART</text>
+  <text x="317" y="239.25" font-size="3.8" font-weight="700" text-anchor="start" dominant-baseline="central" fill="#192d3a">ПК</text>
+  <line x1="220" y1="243.5" x2="298" y2="243.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="314" y1="243.5" x2="405" y2="243.5" stroke="#ccd6dd" stroke-width="0.17"/>
+  <line x1="298" y1="247.4" x2="314" y2="247.4" stroke="#344856" stroke-width="0.38"/>
+  <circle cx="298" cy="247.4" r=".47" fill="#344856"/><circle cx="314" cy="247.4" r=".47" fill="#344856"/>
+  <text x="223" y="247.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Разъём USB</text>
+  <text x="317" y="247.4" font-size="3.45" font-weight="400" text-anchor="start" dominant-baseline="central" fill="#192d3a">Порт USB</text>
+  </g>
+ </g>
+</svg>
