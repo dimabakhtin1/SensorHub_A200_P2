@@ -4,7 +4,19 @@
 
 ## Публикуемая редакция
 
-Исходный комплект: `SensorHub_A200_P2.zip`. Аппаратная редакция P2 от 15.12.2026. Схема, плата, локальные библиотеки, PDF и перечень элементов перенесены из комплекта. При подготовке репозитория обновлено описание и добавлены повторные отчёты проверок.
+Исходный комплект — аппаратная редакция P2; в этой копии обновлены наименования и обозначения цепей. Аппаратная редакция P2 от 15.12.2026. Схема, плата, локальные библиотеки, PDF и перечень элементов перенесены из комплекта. При подготовке репозитория обновлено описание и добавлены повторные отчёты проверок.
+
+## Проверка после переименования
+
+Схема и плата повторно проверены KiCad 10.0.8. Проверки ERC и DRC завершились без нарушений; неподключённых элементов и расхождений платы со схемой нет. Проверки выполнялись с настройками проекта, в которых некоторые типы проверок отключены.
+
+- [ERC переименованного проекта](../reports/renamed/ERC.json)
+- [DRC и соответствие схеме](../reports/renamed/DRC.json)
+- [Сверка геометрии и соединений](../reports/renamed/structural-audit.json)
+
+Сверка исходной и переименованной копий подтвердила совпадение координат компонентов и площадок, геометрии дорожек и переходных отверстий, числа зон и состава подключений схемы с учётом переименованной цепи. Надписи на шелкографии изменены.
+
+Архивные JSON-отчёты ниже относятся к проверкам до переименования; пути и обозначения в копии приведены к новым именам. Исходные исторические файлы сохранены в исходном комплекте. Карта [текущих переходов GND](../Проверка/Переходы_GND.png) построена по текущему файлу платы, а [архивная карта GND](../Проверка/Архив_95_GND.png) — по сохранённому историческому снимку.
 
 ## Повторные проверки 19.12.2026
 
@@ -27,8 +39,8 @@
 
 ```sh
 mkdir -p build/checks
-kicad-cli sch erc --format json --severity-all --exit-code-violations --output build/checks/ERC.json SensorHub_A200_Layout.kicad_sch
-kicad-cli pcb drc --format json --severity-all --schematic-parity --refill-zones --exit-code-violations --output build/checks/DRC.json SensorHub_A200_Layout.kicad_pcb
+kicad-cli sch erc --format json --severity-all --exit-code-violations --output build/checks/ERC.json SensorHub_Layout.kicad_sch
+kicad-cli pcb drc --format json --severity-all --schematic-parity --refill-zones --exit-code-violations --output build/checks/DRC.json SensorHub_Layout.kicad_pcb
 ```
 
 В PowerShell папка создаётся командой `New-Item -ItemType Directory -Force build/checks`. Для стандартной установки KiCad в Windows CLI можно вызвать как `& 'C:\Program Files\KiCad\10.0\bin\kicad-cli.exe'` с теми же аргументами.
