@@ -1,5 +1,5 @@
 name: Технический вопрос по плате
-description: Вопрос по схеме, разъёмам, номиналам или топологии SensorHub A200.
+description: Вопрос по схеме, разъёмам, номиналам или топологии SensorHub.
 title: "[P2] "
 body:
   - type: input
