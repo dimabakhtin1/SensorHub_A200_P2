@@ -1,0 +1,23 @@
+name: Технический вопрос по плате
+description: Вопрос по схеме, разъёмам, номиналам или топологии SensorHub A200.
+title: "[P2] "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Редакция платы и версия KiCad
+      placeholder: P2, KiCad 10.0.8
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Элемент, цепь или разъём
+      placeholder: U2, ADC_A4, J1.3
+  - type: textarea
+    id: question
+    attributes:
+      label: Описание вопроса
+      description: Укажите ожидаемое поведение и приложите фрагмент схемы или платы.
+    validations:
+      required: true
