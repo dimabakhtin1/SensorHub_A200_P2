@@ -1,0 +1,22 @@
+# Локальные настройки и резервные копии KiCad
+*.kicad_prl
+*.lck
+~*.lck
+*.bak
+*.bck
+*-backups/
+_autosave-*
+_saved_*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+.history/
+
+# Временные экспорты и локальные настройки редакторов
+build/
+analysis/
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

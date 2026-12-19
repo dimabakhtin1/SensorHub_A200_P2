@@ -1,0 +1,74 @@
+﻿Позиция;Наименование или номинал;Посадочное место;Установка
+C1;1uF >=10V;Capacitor_SMD:C_0805_2012Metric;Основной вариант
+C2;1uF >=10V;Capacitor_SMD:C_0805_2012Metric;Основной вариант
+C3;100nF;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C4;100nF;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C5;100nF;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C6;100nF;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C7;10uF >=10V X7R;Capacitor_SMD:C_1206_3216Metric;Основной вариант
+C8;10uF >=10V X7R;Capacitor_SMD:C_1206_3216Metric;Основной вариант
+C9;10uF >=10V X7R;Capacitor_SMD:C_1206_3216Metric;Основной вариант
+C10;10uF >=10V X7R;Capacitor_SMD:C_1206_3216Metric;Основной вариант
+C11;1 uF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C12;2.2 uF 16 V X7R;Capacitor_SMD:C_0805_2012Metric;Основной вариант
+C13;100 nF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C14;100 pF C0G;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C15;100 pF C0G;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C16;100 pF C0G;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C17;100 pF C0G;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C18;100 nF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C19;100 nF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C20;100 nF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+C21;100 nF 16 V X7R;Capacitor_SMD:C_0603_1608Metric;Основной вариант
+J1;MP_PT_150_10_M1_L;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical;Основной вариант
+J2;5 V REGULATED;Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical;Основной вариант
+J3;TO A200 XP1;Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical;Основной вариант
+J4;TO A200 XP3/XP4;Connector_JST:JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical;Основной вариант
+J5;S2 / RESISTIVE FIXTURE;Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical;Основной вариант
+J6;FIXTURE ARM, 2 SHUNTS;Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical;Основной вариант
+R1;10k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R2;2k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R3;1k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R4;1k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R5;2.74k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R6;10k 0.01% 2ppm;Resistor_SMD:R_0805_2012Metric;Основной вариант
+R7;10k 0.01% 2ppm;Resistor_SMD:R_0805_2012Metric;Основной вариант
+R8;10k 0.01% 2ppm;Resistor_SMD:R_0805_2012Metric;Основной вариант
+R9;1k 0.01% 2ppm;Resistor_SMD:R_0805_2012Metric;Основной вариант
+R10;10k 0.01% 2ppm;Resistor_SMD:R_0805_2012Metric;Основной вариант
+R11;499R 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R12;10k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R13;10k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R14;10k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R15;10k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R16;47 k;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R17;DNP / 10 k fixture;Resistor_SMD:R_0603_1608Metric;Не устанавливать. Только для резистивного эквивалента
+R18;DNP / 0 R fixture;Resistor_SMD:R_0603_1608Metric;Не устанавливать. Только для резистивного эквивалента
+R19;47 k;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R20;47 k;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R21;200 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R22;240 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R23;200 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R24;240 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R25;200 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R26;240 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R27;200 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R28;240 k 0.1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R30;47 k;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R31;47 k;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R32;47 k;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R33;47 k;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R34;1.00 k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R35;1.00 k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R36;1.00 k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+R37;1.00 k 1%;Resistor_SMD:R_0603_1608Metric;Основной вариант
+U1;REF3330AIDBZT;Package_TO_SOT_SMD:SOT-23;Основной вариант
+U2;INA333AIDGKT;SensorHub_PCB:TI_DGK0008A;Основной вариант
+U3;INA333AIDGKT;SensorHub_PCB:TI_DGK0008A;Основной вариант
+U4;OPA2320AIDR;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;Основной вариант
+U5;MCP1700T-3302E/TT;Package_TO_SOT_SMD:SOT-23;Основной вариант
+U6;SN74AHCT1G125DBVR;Package_TO_SOT_SMD:SOT-23-5;Основной вариант
+U7;OPA2320AIDR;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;Основной вариант
+U8;TMUX1208PWR;Package_SO:TSSOP-16_4.4x5mm_P0.65mm;Основной вариант
+U9;TMUX1574PWR;Package_SO:TSSOP-16_4.4x5mm_P0.65mm;Основной вариант
+U10;OPA2320AIDR;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;Основной вариант
